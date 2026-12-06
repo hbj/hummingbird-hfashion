@@ -1,0 +1,6 @@
+config
+templates
+assets
+modules
+plugins
+preview.png
